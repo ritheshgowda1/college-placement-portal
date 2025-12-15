@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Resume Upload</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background: #f1f5f9;
+    }
+    .box {
+      width: 360px;
+      margin: 120px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px gray;
+    }
+    input {
+      margin-top: 15px;
+    }
+    button {
+      padding: 10px 25px;
+      background: #1e40af;
+      color: white;
+      border: none;
+      margin-top: 20px;
+      font-size: 15px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    a {
+      display: block;
+      margin-top: 20px;
+      color: #1e40af;
+      text-decoration: none;
+    }
+    #info {
+      margin-top: 15px;
+      font-size: 14px;
+      color: #111;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h2>Upload Your Resume</h2>
+
+  <input type="file" id="file"><br>
+
+  <div id="info"></div>
+
+  <button onclick="upload()">Upload</button>
+
+  <a href="index.html">Back to Home</a>
+</div>
+
+<script>
+function upload() {
+  let fileInput = document.getElementById("file");
+  let info = document.getElementById("info");
+
+  if (fileInput.files.length === 0) {
+    alert("Please select a resume file first!");
+    return;
+  }
+
+  let file = fileInput.files[0];
+
+  info.innerHTML =
+    "<b>File Selected:</b> " + file.name +
+    "<br><b>File Size:</b> " + (file.size / 1024).toFixed(2) + " KB";
+
+  alert("Resume Uploaded Successfully ✅ (Demo)");
+}
+</script>
+
+</body>
+</html>

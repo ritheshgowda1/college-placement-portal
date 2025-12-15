@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Login</title>
+  <style>
+    body {
+      background: #eef2ff;
+      font-family: Arial;
+    }
+    .box {
+      width: 320px;
+      margin: 120px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 0 15px gray;
+    }
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 12px;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 15px;
+      background: #1e40af;
+      color: white;
+      border: none;
+      font-size: 15px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    a {
+      display: block;
+      margin-top: 15px;
+      color: #1e40af;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h2>Student Login</h2>
+
+  <input id="reg" placeholder="Register Number">
+  <input id="pass" type="password" placeholder="Password">
+
+  <button onclick="login()">Login</button>
+  <a href="index.html">Back to Home</a>
+</div>
+
+<script>
+function login() {
+  let r = document.getElementById("reg").value;
+  let p = document.getElementById("pass").value;
+
+  if (r === "" || p === "") {
+    alert("Please fill all fields");
+  } else {
+    alert("Login Successful!\nWelcome " + r);
+  }
+}
+</script>
+
+</body>
+</html>

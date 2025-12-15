@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>College Placement Portal</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: #0f172a;
+      color: white;
+    }
+
+    /* Navigation Bar */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(30, 41, 59, 0.85);
+      backdrop-filter: blur(10px);
+      padding: 15px 30px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    nav h2 {
+      margin: 0;
+      font-weight: 600;
+      font-size: 22px;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: #93c5fd;
+      margin-left: 20px;
+      font-weight: 400;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: white;
+    }
+
+    /* Hero Section */
+    .hero {
+      margin-top: 100px;
+      text-align: center;
+      padding: 50px;
+    }
+
+    .hero h1 {
+      font-size: 40px;
+      font-weight: 600;
+      animation: fadeIn 1s;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #cbd5e1;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Stats */
+    .stats {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 40px;
+    }
+
+    .stat-box {
+      background: rgba(255,255,255,0.08);
+      padding: 20px 30px;
+      border-radius: 12px;
+      text-align: center;
+      backdrop-filter: blur(5px);
+      border: 1px solid rgba(255,255,255,0.1);
+      transition: 0.3s;
+    }
+
+    .stat-box:hover {
+      transform: scale(1.05);
+    }
+
+    .stat-box h3 {
+      font-size: 26px;
+      margin: 0;
+      color: #38bdf8;
+    }
+
+    .stat-box p {
+      margin: 5px 0 0;
+      font-size: 14px;
+      color: #cbd5e1;
+    }
+
+    /* Company Cards */
+    .company-section {
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    .company-section h2 {
+      font-size: 30px;
+      margin-bottom: 20px;
+    }
+
+    .grid {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      padding: 20px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      width: 220px;
+      padding: 18px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+      text-align: center;
+      backdrop-filter: blur(5px);
+      border: 1px solid rgba(255,255,255,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    }
+
+    .logo {
+      width: 120px;
+      height: 60px;
+      object-fit: contain;
+      margin-bottom: 10px;
+    }
+
+    button {
+      margin-top: 12px;
+      padding: 10px 20px;
+      width: 100%;
+      background: #1d4ed8;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #3b82f6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      margin-top: 50px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+  <h2>COLLEGE PLACEMENT PORTAL</h2>
+  <div>
+    <a href="login.html">Student Login</a>
+    <a href="upload.html">Resume Upload</a>
+    <a href="placed.html">Placed Students</a>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<div class="hero">
+  <h1>Build Your Career With Top Companies</h1>
+  <p>Your gateway to internships, placements, and dream job opportunities.</p>
+</div>
+
+<!-- Statistics -->
+<div class="stats">
+  <div class="stat-box">
+    <h3>120+</h3>
+    <p>Students Placed</p>
+  </div>
+  <div class="stat-box">
+    <h3>40+</h3>
+    <p>Companies Visited</p>
+  </div>
+  <div class="stat-box">
+    <h3>18 LPA</h3>
+    <p>Highest Package</p>
+  </div>
+</div>
+
+<!-- Companies -->
+<div class="company-section">
+  <h2>Top Recruiting Companies</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/b/b1/Tata_Consultancy_Services_Logo.svg">
+
+      <h3>TCS</h3>
+      <button onclick="go('https://www.tcs.com/careers')">Apply</button>
+    </div>
+
+    <div class="card">
+<img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/9/95/Infosys_logo.svg">
+      <h3>Infosys</h3>
+      <button onclick="go('https://careers.infosys.com')">Apply</button>
+    </div>
+
+    <div class="card">
+<img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/c/cd/Accenture.svg">
+      <h3>Accenture</h3>
+      <button onclick="go('https://www.accenture.com/in-en/careers')">Apply</button>
+    </div>
+
+    <div class="card">
+<img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/a/a0/Wipro_Primary_Logo_Color_RGB.svg">
+      <h3>Wipro</h3>
+      <button onclick="go('https://careers.wipro.com')">Apply</button>
+    </div>
+
+    <div class="card">
+<img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg">
+      <h3>IBM</h3>
+      <button onclick="go('https://www.ibm.com/careers')">Apply</button>
+    </div>
+
+    <div class="card">
+<img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Capgemini_2017_logo.svg">
+      <h3>Capgemini</h3>
+      <button onclick="go('https://www.capgemini.com/in-en/careers/')">Apply</button>
+    </div>
+
+    <div class="card">
+<img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg">
+      <h3>Amazon</h3>
+      <button onclick="go('https://www.amazon.jobs')">Apply</button>
+    </div>
+
+    <div class="card">
+<img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Flipkart_logo.png">
+      <h3>Flipkart</h3>
+      <button onclick="go('https://www.flipkartcareers.com')">Apply</button>
+    </div>
+
+    <div class="card">
+<img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg">
+      <h3>Google</h3>
+      <button onclick="go('https://careers.google.com')">Apply</button>
+    </div>
+
+    <div class="card">
+<img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg">
+      <h3>Microsoft</h3>
+      <button onclick="go('https://careers.microsoft.com')">Apply</button>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  © 2025 College Placement Portal – All Rights Reserved
+</footer>
+
+<script>
+function go(link){
+  window.open(link, "_blank");
+}
+</script>
+
+</body>
+</html>
